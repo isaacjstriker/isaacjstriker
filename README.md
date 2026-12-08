@@ -6,10 +6,10 @@
 
 My name is Isaac Striker. Ever since enrolling in Boot.dev's computer science course, I've developed a love for software engineering, and have had the opportunity to put my skills to the test by building several shipped tools.
 
-- 🦀 I'm currently learning Rust
+- 🦀 I'm currently learning Payload CMS
 - ⚡ I do my best to write clear and concise code that is easy to understand for other developers
 - 🔭 I love building new tools and putting my coding knowledge into practice (learning by doing)
-- 🖥️ My Linux distro of choice is currently Ubuntu
+- 🖥️ My distro of choice is currently Mac OS
 
 Check out my Boot.dev profile by clicking <a href="https://www.boot.dev/u/isaacstriker" target="_blank" rel="noopener noreferrer">here</a>
 
